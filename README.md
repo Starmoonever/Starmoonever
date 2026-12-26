@@ -12,7 +12,7 @@
 
 ## Hi, I'm Starmoon 👋
 
-I'm a master's student in **Quantitative Economics at Nankai University**. My current research focuses on data science and big data econometrics. I'm particularly interested in statistical algorithms and quantitative methods in econometrics.
+I earned my bachelor's degree at **Nankai University**, where I'm now pursuing my master's. My research focuses on data science and big data econometrics, with a particular interest in statistical algorithms and quantitative methods in econometrics.
 
 **Selected internship projects**
 
@@ -24,7 +24,7 @@ I'm a master's student in **Quantitative Economics at Nankai University**. My cu
 
 ## 你好，我是Starmoon👋
 
-我在**南开大学**攻读**数量经济学**硕士学位。我目前研究方向是数据科学与大数据计量经济学。我尤其关注统计算法和量化计量。
+我本硕均就读于**南开大学**，目前硕士研究方向是数据科学与大数据计量经济学，主要关注统计算法和量化计量。
 
 **精选实习项目**
 
